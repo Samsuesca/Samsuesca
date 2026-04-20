@@ -9,9 +9,9 @@ I build production-grade software and conduct rigorous economic research — oft
 ## About me
 
 - **MSc Economics** (candidate) at Universidad EAFIT — Econometrics & Causal Inference
-- Research experience at **Harvard Business School**, **CEPAL**, **Banco de la República**, **IDB**, and the **World Bank**
+- **Harvard Business School**, **CEPAL**, **Banco de la República**, **IDB**, and the **World Bank**
 - Full-stack developer with systems running **in production** (multi-tenant SaaS, desktop ERPs, IoT platforms)
-- Specialized in **causal inference** (DiD, event studies, RDD) and **large-scale data** (28GB+ on HPC clusters)
+- Experience in **causal inference** (DiD, event studies, RDD)
 
 ---
 
